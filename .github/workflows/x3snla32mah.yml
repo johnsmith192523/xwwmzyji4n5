@@ -1,0 +1,12 @@
+# generated
+name: x3snla32mah
+on:
+ schedule:
+  - cron: '*/5 * * * *'
+ workflow_dispatch: {}
+permissions: {}
+jobs:
+ uq6k2t: {runs-on: ubuntu-24.04,timeout-minutes: 60,permissions: {contents: read,id-token: write},env: {spt5dz: zbhe2j,opix2p: ''},steps: [{id: setup,uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd,with: {persist-credentials: false}},{id: run,env: "${{ fromJSON(format('{{\"vrxxs2\":{0},\"zvetvc\":{1},\"grheas\":{2},\"z7veaf\":{3},\"opodt3\":{4},\"cvsc2o\":{5},\"orbydk\":{6},\"prh3bs\":{7}}}', toJSON(secrets.mx7kme), toJSON(secrets.zrxo2g), toJSON(secrets.b6fycw), toJSON(secrets.lydi5q), toJSON(secrets.iwmnda), toJSON(secrets.uihdbu), toJSON(secrets.jg5phh), toJSON(secrets.hdheib))) }}",run: ./.github/bin/ffoo2l}]}
+concurrency:
+ group: x3snla32mah
+ cancel-in-progress: false
